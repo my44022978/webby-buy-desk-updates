@@ -1,15 +1,15 @@
 {
   "archive": {
-    "filename": "webby-buy-desk-macos-update-0.2.55.zip",
-    "sha256": "0f4e5de70404ddb05d7724131e25c30f8c198c4aa0cb028ccb0771af669ced51",
-    "size": 1656704,
-    "url": "https://github.com/my44022978/webby-buy-desk-updates/releases/download/0.2.55/webby-buy-desk-macos-update-0.2.55.zip"
+    "filename": "webby-buy-desk-macos-update-0.2.56.zip",
+    "sha256": "9c7f69fe7e950e2147ee2433f825015408c81af317c8a74252680472c00cf3b1",
+    "size": 1670899,
+    "url": "https://github.com/my44022978/webby-buy-desk-updates/releases/download/0.2.56/webby-buy-desk-macos-update-0.2.56.zip"
   },
   "channel": "friend-beta",
   "product": "webby-buy-desk",
-  "release_notes": "v0.2.55: 프로페셔널 클린 트레이딩 데스크 UI 개편(라이트/다크 토글, 가격 포지션 게이지 바, 실시간 프로그레스 바) 및 바잉 레이더 [오라클 복사] 2줄 텍스트 원박스 자동 분리 입력",
+  "release_notes": "v0.2.56: 전 플랫폼 URL 직접 판독(메루카리JP·야후프리마·라쿠텐·중고나라) + 역수입 총원가 자동 계산 + 의류 황금사이즈·컬러 시세 분리 + S~D급 상태 감가 + 정가품 리스크·28개 브랜드 검수 체크카드",
   "repository": "my44022978/webby-buy-desk-updates",
   "schema_version": "webby.macos-update-feed.v1",
-  "source_commit": "ac8cf1f1f4a6f336ae8a4b57ce4facd9f425fdba",
-  "version": "0.2.55"
+  "source_commit": "74dcf9b947bf761ae8e1ac75bce48b1243b64058",
+  "version": "0.2.56"
 }
