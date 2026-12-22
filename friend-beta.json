@@ -1,15 +1,15 @@
 {
   "archive": {
-    "filename": "webby-buy-desk-macos-update-0.2.57.zip",
-    "sha256": "8c3190ea734115d031c41e62f84bb4d240e99348ff434a4090770264c9262cff",
-    "size": 1674698,
-    "url": "https://github.com/my44022978/webby-buy-desk-updates/releases/download/0.2.57/webby-buy-desk-macos-update-0.2.57.zip"
+    "filename": "webby-buy-desk-macos-update-0.2.58.zip",
+    "sha256": "db10cbfd7125edde80550e6d0dbccc334b4b5e6570137a543deb854efaaa6f47",
+    "size": 1693607,
+    "url": "https://github.com/my44022978/webby-buy-desk-updates/releases/download/0.2.58/webby-buy-desk-macos-update-0.2.58.zip"
   },
   "channel": "friend-beta",
   "product": "webby-buy-desk",
-  "release_notes": "v0.2.57: 스캔 속도 35~45% 고속화(이미지/미디어 차단·대기시간 제거·오류 즉시 중단) + 0.01초 실시간 네고 시뮬레이터 + 꼼데(PLAY/옴므플러스/포에버)·폴로 베어/RRL·아워레가시·니들스·캐피탈 라인 분리",
+  "release_notes": "v0.2.58: 매물 사진 비전 AI/Apple Vision 워시택 OCR 이중 감정기 + SQLite 시세 캐시(반복 조회 0.3초) + 실시간 ECB 환율 자동 갱신 + 계절 역시즌 회전율 진단 & 원클릭 급매 프리셋",
   "repository": "my44022978/webby-buy-desk-updates",
   "schema_version": "webby.macos-update-feed.v1",
-  "source_commit": "16aa8948b867177f9209f20b383c0722d183d9ad",
-  "version": "0.2.57"
+  "source_commit": "e795f5cf03eca4edab35ed148ddc0b85257b75db",
+  "version": "0.2.58"
 }
